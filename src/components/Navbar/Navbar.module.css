@@ -1,0 +1,116 @@
+/* Navbar.module.css */
+.navbar {
+  position: fixed;
+  width: 100%;
+  z-index: 40;
+  transition: all 0.3s;
+}
+
+.navbarScrolled {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  background: hsl(var(--background) / 0.8);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.navbarDefault {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: hsl(var(--primary));
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.logoText {
+  position: relative;
+  z-index: 10;
+}
+
+.logoHighlight {
+  text-shadow: 0 0 10px rgba(167, 139, 250, 0.5);
+  color: hsl(var(--foreground));
+}
+
+.desktopNav {
+  display: none;
+  gap: 2rem;
+}
+
+.navLink {
+  color: hsl(var(--foreground) / 0.8);
+  transition: color 0.3s;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  color: hsl(var(--primary));
+}
+
+.mobileMenuButton {
+  padding: 0.5rem;
+  color: hsl(var(--foreground));
+  z-index: 50;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.mobileMenu {
+  position: fixed;
+  inset: 0;
+  background: hsl(var(--background) / 0.95);
+  backdrop-filter: blur(12px);
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.mobileMenuOpen {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mobileMenuClosed {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mobileNavLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  font-size: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .desktopNav {
+    display: flex;
+  }
+
+  .mobileMenuButton {
+    display: none;
+  }
+
+  .mobileMenu {
+    display: none;
+  }
+}

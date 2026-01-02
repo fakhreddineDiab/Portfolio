@@ -1,0 +1,42 @@
+/* Footer.module.css */
+
+.footer {
+  padding: 3rem 1rem;
+  background: hsl(var(--card));
+  position: relative;
+  border-top: 1px solid hsl(var(--border));
+  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.copyright {
+  font-size: 0.875rem;
+  color: hsl(var(--muted-foreground));
+}
+
+.scrollTopButton {
+  padding: 0.5rem;
+  border-radius: 9999px;
+  background: hsl(var(--primary) / 0.1);
+  color: hsl(var(--primary));
+  transition: all 0.3s;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.scrollTopButton:hover {
+  background: hsl(var(--primary) / 0.2);
+  transform: translateY(-2px);
+}
+
+.scrollTopButton:active {
+  transform: translateY(0);
+}
